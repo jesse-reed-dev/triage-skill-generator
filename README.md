@@ -6,10 +6,10 @@ The generated bundle is based on [triage-agent](https://github.com/jesse-reed-de
 
 ## Status
 
-🚧 Early development — currently a fresh Next.js scaffold. Roadmap:
+🚧 Early development. Roadmap:
 
 1. ✅ Scaffold + Vercel deploy
-2. Config form UI
+2. ✅ Config form UI
 3. Validation (+ GitHub repo checks)
 4. Generator core (templating)
 5. Zip download
